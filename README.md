@@ -9,10 +9,10 @@
 
        <style>
        header
-{background-color:blue;color:white;padding-top:40px;padding-bottom:40px;text-align:center}
+{background-color:blue;color:white;padding-top:40px;padding-bottom:40px;text-align:center;}
 
     #one
- {background-color:gray;display:grid;grid-template-columns:50% 50% ;gap:10px;text-align:center;}
+ {background-color:gray;display:grid;grid-template-columns:50% 50% ;gap:10px;text-align:center;width:90px;}
                    
 #six{
 background-color:green;padding:40px;border-radius:20px;text:bold;font-size:18px
