@@ -31,7 +31,7 @@ a
 h2{text-align:center;bold;}
 
 #three
-{padding:10px;display:flex;gap:20px;padding:10px;text-align:center;margin-right:50px;}
+{padding:10px;display:flex;gap:20px;padding:10px;text-align:center;}
 
 h4{
 background-color:blue;text-align:center;border-radius:10px;padding:10px;color:white;display:inline-block;margin:left:7px;
