@@ -44,14 +44,16 @@ background-color:blue;text-align:center;border-radius:10px;padding:10px;color:wh
 {text-align:center;
 }
          </style>
- </head>
+ 
 
 <body>
+
+  
 <header>
 <h2>LOSHI CAA 9</h2>
 <h3>learn | practice | grow</h3>
 </header>
-</div>
+
 
 <div id="two">
 <a href="https://www.instragram.com" id="ten">instragram
